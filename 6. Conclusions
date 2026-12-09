@@ -1,0 +1,8 @@
+# 6. Conclusions
+
+In conclusion, Gaussian process regression models were found to be highly appropriate in a practical application such as predicting the state of charge of an electric vehicle battery,
+yielding comparable results to neural networks, which can usually capture highly irregular and complex relationships better.
+
+Future improvements could include a sixth input feature, accounting for aging of the batteries, that could highlight the capacity they have at the moment compared to their original capacity.
+Regarding the algorithm part, a hybrid or ensemble model could potentially provide even better results, by using a neural network to get an initial prediction and then applying a Gaussian process regression
+to estimate uncertainty over these outputs and model the possible functions further.
